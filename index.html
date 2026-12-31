@@ -1,13 +1,41 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EVA Delicampo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EVA - Lácteos Delicampo</title>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;text-align:center;color:#252525;background:#fff9ef}
+header{padding:18px 14px 8px}
+h1{margin:8px 0;color:#287b38;font-size:1.65rem}
+h2{margin:8px 0;font-size:1.25rem}
+p{margin:8px 16px 14px;line-height:1.45}
+model-viewer{display:block;width:100%;height:70vh;min-height:420px;background:#f3eee5}
+#ar-button{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);border:0;border-radius:12px;padding:14px 18px;color:white;background:#287b38;font-size:16px;font-weight:bold;white-space:nowrap}
+footer{padding:12px;font-size:13px;color:#555}
+</style>
 </head>
-<body style="font-family:Arial;text-align:center;background:#fff8ed">
-<h1>LACTEOS DELICAMPO</h1>
+<body>
+<header>
+<h1>LÁCTEOS DELICAMPO</h1>
 <h2>¡Hola! Soy EVA</h2>
-<p>Bienvenido a nuestra experiencia de realidad aumentada.</p>
+<p>Conoce nuestra experiencia en 3D y realidad aumentada.</p>
+</header>
+<model-viewer
+src="./hf_20261231_023229_d16503a3-6d61-421e-9d9b-161780d75b80%20-%20Copiar.glb"
+alt="Modelo 3D de EVA, representante de Lácteos Delicampo"
+camera-controls
+auto-rotate
+shadow-intensity="1"
+exposure="1"
+ar
+ar-modes="webxr scene-viewer quick-look"
+environment-image="neutral">
+<button id="ar-button" slot="ar-button">VER A EVA EN REALIDAD AUMENTADA</button>
+</model-viewer>
+<footer>Experiencia de Lácteos Delicampo</footer>
 </body>
 </html>
